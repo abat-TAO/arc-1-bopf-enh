@@ -15,10 +15,10 @@
     "test": "tsc -p tsconfig.test.json && node tests/run.mjs"
   },
   "devDependencies": {
-    "@types/node": "22.20.7",
+    "@types/node": "22.20.8",
     "arc-1": "1.13.0",
     "esbuild": "0.28.2",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "zod": "4.6.7"
   }
 }
